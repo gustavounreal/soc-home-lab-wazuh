@@ -1,6 +1,5 @@
 # SOC Home Lab | Blue Team & Incident Detection
 
-![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow)
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-blue)
 ![VirtualBox](https://img.shields.io/badge/Hypervisor-VirtualBox_7.x-orange)
 ![Windows](https://img.shields.io/badge/OS-Windows_11_Pro-0078D6?logo=windows)
